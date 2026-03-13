@@ -1,0 +1,7 @@
+framework:
+    http_client:
+        scoped_clients:
+            open.meteo.client:
+                base_uri: "%env(resolve:OPEN_METEO_API_BASE_URI)%"
+            geo.api.client:
+                base_uri: "%env(resolve:GEO_API_BASE_URI)%"
